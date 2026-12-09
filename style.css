@@ -1,7 +1,7 @@
 /* ============================================================
-   kakupro スタイルシート
-   構成: 1. デザイントークン / 2. ベース / 3. レイアウト /
-         4. コンポーネント / 5. 動きを減らす設定
+   🪪 kakupro スタイルシート
+   構成: デザイントークン / ベース / レイアウト /
+         コンポーネント / 動きを減らす設定
    コントラスト: 通常文字は両テーマとも 4.5:1 以上を計算で確認済み。
    - ダーク: 本文 #ecf1f8 / 背景 #0a0f1c = 16.85, 補助 #9db1c7 / カード #111a2c = 7.90
    - ライト: 本文 #17263e / 背景 #f3f5fa = 13.92, 補助 #5b6f88 / カード #ffffff = 5.15
@@ -10,7 +10,7 @@
       同系の濃色を主要ボタンの背景専用トークンとして分けた)
    ============================================================ */
 
-/* ---------- 1. デザイントークン ---------- */
+/* ---------- 🎨 デザイントークン ---------- */
 :root {
   --bg: #0a0f1c;
   --panel: #111a2c;
@@ -55,7 +55,7 @@
   color-scheme: light;
 }
 
-/* ---------- 2. ベース ---------- */
+/* ---------- 🧱 ベース ---------- */
 * { box-sizing: border-box; }
 html, body { margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
@@ -83,7 +83,7 @@ a { color: var(--accent); }
 }
 .skip-link:focus { top: 12px; }
 
-/* ---------- 3. レイアウト ---------- */
+/* ---------- 📐 レイアウト ---------- */
 .wrap { max-width: var(--content-width); margin: 0 auto; padding: 0 var(--space); }
 main {
   max-width: var(--content-width); margin: 0 auto;
@@ -95,8 +95,8 @@ main {
   padding: 30px var(--space) 10px; text-align: center;
 }
 
-/* ---------- 4. コンポーネント ---------- */
-/* トップバー */
+/* ---------- 🧩 コンポーネント ---------- */
+/* 🔝 トップバー */
 .topbar {
   position: sticky; top: 0; z-index: 50;
   background: var(--bar-bg);
@@ -115,7 +115,7 @@ main {
 :root[data-theme="light"] .theme-toggle .icon-sun { display: block; }
 :root[data-theme="light"] .theme-toggle .icon-moon { display: none; }
 
-/* ヘッダー */
+/* 🏷️ ヘッダー */
 .eyebrow { color: var(--grad-2); letter-spacing: 0.22em; font-size: 0.72rem; font-weight: 700; margin: 0 0 8px; }
 :root[data-theme="light"] .eyebrow { color: var(--grad-2); }
 .hero h1 { margin: 0; font-size: 1.9rem; letter-spacing: 0.02em; }
@@ -133,7 +133,7 @@ main {
 }
 .tagline { color: var(--muted); margin: 6px 0 0; font-size: 0.95rem; }
 
-/* カード */
+/* 🃏 カード */
 .card {
   background: var(--panel); border: 1px solid var(--border);
   border-radius: var(--radius); padding: 22px; box-shadow: var(--shadow);
@@ -147,7 +147,7 @@ main {
 .card p { margin: 0 0 10px; }
 .card p:last-child { margin-bottom: 0; }
 
-/* プロフィール */
+/* 👤 プロフィール */
 .profile-list { display: grid; gap: 10px; }
 .profile-row {
   display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
@@ -160,7 +160,7 @@ main {
 .profile-row .lock input { accent-color: var(--accent); }
 .profile-row .reroll { padding: 6px 12px; font-size: 0.85rem; }
 
-/* ボタン・フォーム */
+/* 🔘 ボタン・フォーム */
 .button-row { display: flex; gap: 10px; flex-wrap: wrap; margin: 14px 0 4px; }
 button {
   font-weight: 700; padding: 10px 16px; border-radius: 999px;
@@ -187,7 +187,7 @@ textarea {
   border-radius: var(--radius-sm); margin-top: 14px; background: var(--panel-2);
 }
 
-/* フッター (ブランド + 説明 + ナビ) */
+/* 🔻 フッター (ブランド + 説明 + ナビ) */
 .site-footer { border-top: 1px solid var(--border); margin-top: 10px; }
 .footer-in {
   max-width: var(--content-width); margin: 0 auto; padding: 20px var(--space) 30px;
@@ -200,7 +200,7 @@ textarea {
 .footer-nav a { color: var(--muted); text-decoration: none; }
 .footer-nav a:hover { color: var(--text); text-decoration: underline; }
 
-/* ---------- 5. 動きを減らす設定 ---------- */
+/* ---------- ♿ 動きを減らす設定 ---------- */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   button { transition: none; }

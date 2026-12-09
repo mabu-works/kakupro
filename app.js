@@ -175,7 +175,7 @@ $('btn-copy').addEventListener('click', async () => {
   function apply(theme) {
     root.setAttribute('data-theme', theme);
     var btn = document.getElementById('themeToggle');
-    /* アイコン表示は CSS が data-theme で切り替える */
+    /* 🎨 アイコン表示は CSS が data-theme で切り替える */
   }
   var current = root.getAttribute('data-theme');
   if (current !== 'light' && current !== 'dark') {
@@ -187,7 +187,7 @@ $('btn-copy').addEventListener('click', async () => {
     btn.addEventListener('click', function () {
       var next = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
       apply(next);
-      try { localStorage.setItem('kakupro-theme', next); } catch (e) { /* 保存できなくても切り替え自体は有効 */ }
+      try { localStorage.setItem('kakupro-theme', next); } catch (e) { /* 💾 保存できなくても切り替え自体は有効 */ }
     });
   }
 })();
