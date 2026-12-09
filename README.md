@@ -2,7 +2,7 @@
 
 | 項目 | 内容 |
 |---|---|
-| バージョン | 1.0.0 |
+| バージョン | 1.1.0 |
 | 状態 | 公開中 |
 | 公開先 | [kakupro.vercel.app](https://kakupro.vercel.app) |
 | 実装 | 素の HTML / CSS / JavaScript（ビルド不要の静的サイト）＋ Windows 版（.NET 8 / WinForms） |
@@ -53,7 +53,7 @@
 - ビルド不要の静的サイト（素の HTML / CSS / JavaScript、外部リソース不使用）。
 - 状態は項目ごとの `{ value, locked }` を保持し、再生成・再抽選・固定はすべてこの状態に対して操作しています。プロフィール自体は保存されず、端末に残るのはテーマ選択（localStorage キー `kakupro-theme`）だけです。
 - 生成の純粋ロジックは `js/profile-core.js` に分離し、Node の標準テスト（`npm test`、依存なし）で検証しています。
-- Service Worker（`sw.js`）が同一オリジンのGETリクエストを `kakupro-v1` キャッシュに保存します。
+- Service Worker（`sw.js`）が同一オリジンのGETリクエストを `kakupro-v2` キャッシュに保存します。
 - アイコンは角丸の teal 背景に白い「架」の文字を描いた PNG です。
 
 ## 📁 ファイル構成

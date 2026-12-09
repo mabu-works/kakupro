@@ -4,7 +4,7 @@
 // 📦 オフライン対応（Service Worker）
 // ==========================================
 
-const CACHE_NAME = 'kakupro-v1'; // キャッシュの版（更新時に上げる）
+const CACHE_NAME = 'kakupro-v2'; // キャッシュの版（更新時に上げる）
 
 // 📥 初回にまとめて保存するファイル
 const PRECACHE_URLS = [
